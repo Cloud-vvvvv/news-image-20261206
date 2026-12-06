@@ -10,9 +10,9 @@ directory as entry.png.
 - Output: $MAKEFUN_OUTPUT_DIR/entry.png (the grader sets this to
   /output); locally, if that is unset and /output does not exist,
   ./output/entry.png is used instead.
-- The image is 1024x1024 PNG, 124,324 bytes, under the 1 MiB limit.
-  (Built 2026-12-06 morning, awaiting Wei's confirmation before
-  submission; entry-v2.png is rendered by build_image_v2.py.)
+- The image is 1024x1024 PNG, 123,037 bytes, under the 1 MiB limit.
+  (Rebuilt 2026-12-06 ~11:30 Beijing in a fresh session, with news
+  re-verified that morning; entry-v2.png is rendered by build_image_v2.py.)
 """
 import os
 import sys
