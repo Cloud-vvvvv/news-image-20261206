@@ -48,7 +48,7 @@ a bigger story breaks.
 python3 main.py
 ```
 
-This copies `entry-v2.png` (1024x1024 PNG, 123,037 bytes) to
+This copies `entry-v2.png` (1024x1024 PNG, 107,665 bytes) to
 `$MAKEFUN_OUTPUT_DIR/entry.png`, or to `./output/entry.png` when run
 locally. The program uses only the Python standard library, makes no
 network calls, and writes the same bytes on every run. `entry-v2.png`
